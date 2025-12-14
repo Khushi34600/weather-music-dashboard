@@ -1,0 +1,38 @@
+date,mood,mood_score,temperature,humidity,rainfall,correlation_strength,weather_condition,correlation_explanation
+2025-12-06,happy,5,22.5,65,0.0,0.0,mild_dry,Weather conditions show minimal influence on happy music choice
+2025-12-06,happy,3,22.5,65,0.0,0.0,mild_dry,Weather conditions show minimal influence on happy music choice
+2025-12-06,happy,9,22.5,65,0.0,0.0,mild_dry,Weather conditions show minimal influence on happy music choice
+2025-12-06,energetic,9,22.5,65,0.0,0.0,mild_dry,Weather conditions show minimal influence on energetic music choice
+2025-12-07,happy,6,24.1,72,2.3,0.0,mild_light_rain_humid,Weather conditions show minimal influence on happy music choice
+2025-12-07,happy,4,24.1,72,2.3,0.0,mild_light_rain_humid,Weather conditions show minimal influence on happy music choice
+2025-12-07,calm,3,24.1,72,2.3,0.5,mild_light_rain_humid,Rainy conditions (2.3mm) align with calm music preference; High humidity (72.0%) supports calm music choice
+2025-12-07,calm,6,24.1,72,2.3,0.65,mild_light_rain_humid,Rainy conditions (2.3mm) align with calm music preference; High humidity (72.0%) supports calm music choice
+2025-12-08,happy,5,19.8,80,8.1,0.0,mild_heavy_rain_very_humid,Weather conditions show minimal influence on happy music choice
+2025-12-08,happy,9,19.8,80,8.1,0.0,mild_heavy_rain_very_humid,Weather conditions show minimal influence on happy music choice
+2025-12-08,energetic,8,19.8,80,8.1,0.0,mild_heavy_rain_very_humid,Weather conditions show minimal influence on energetic music choice
+2025-12-08,energetic,9,19.8,80,8.1,0.0,mild_heavy_rain_very_humid,Weather conditions show minimal influence on energetic music choice
+2025-12-08,happy,7,19.8,80,8.1,0.0,mild_heavy_rain_very_humid,Weather conditions show minimal influence on happy music choice
+2025-12-08,energetic,9,19.8,80,8.1,0.0,mild_heavy_rain_very_humid,Weather conditions show minimal influence on energetic music choice
+2025-12-09,energetic,5,21.3,68,0.5,0.0,mild_drizzle,Weather conditions show minimal influence on energetic music choice
+2025-12-09,calm,3,21.3,68,0.5,0.0,mild_drizzle,Weather conditions show minimal influence on calm music choice
+2025-12-09,sad,1,21.3,68,0.5,0.0,mild_drizzle,Weather conditions show minimal influence on sad music choice
+2025-12-09,calm,2,21.3,68,0.5,0.0,mild_drizzle,Weather conditions show minimal influence on calm music choice
+2025-12-10,calm,4,25.7,55,0.0,0.0,hot_dry,Weather conditions show minimal influence on calm music choice
+2025-12-10,sad,3,25.7,55,0.0,0.0,hot_dry,Weather conditions show minimal influence on sad music choice
+2025-12-10,sad,1,25.7,55,0.0,0.0,hot_dry,Weather conditions show minimal influence on sad music choice
+2025-12-10,sad,2,25.7,55,0.0,0.0,hot_dry,Weather conditions show minimal influence on sad music choice
+2025-12-10,happy,3,25.7,55,0.0,0.3,hot_dry,Hot weather (25.7°C) correlates with happy mood
+2025-12-10,energetic,9,25.7,55,0.0,0.5,hot_dry,Hot weather (25.7°C) correlates with energetic mood
+2025-12-10,happy,8,25.7,55,0.0,0.5,hot_dry,Hot weather (25.7°C) correlates with happy mood
+2025-12-10,energetic,9,25.7,55,0.0,0.5,hot_dry,Hot weather (25.7°C) correlates with energetic mood
+2025-12-11,calm,4,23.2,61,1.2,0.0,mild_drizzle,Weather conditions show minimal influence on calm music choice
+2025-12-11,happy,6,23.2,61,1.2,0.0,mild_drizzle,Weather conditions show minimal influence on happy music choice
+2025-12-11,calm,3,23.2,61,1.2,0.0,mild_drizzle,Weather conditions show minimal influence on calm music choice
+2025-12-11,happy,10,23.2,61,1.2,0.0,mild_drizzle,Weather conditions show minimal influence on happy music choice
+2025-12-11,sad,6,23.2,61,1.2,0.0,mild_drizzle,Weather conditions show minimal influence on sad music choice
+2025-12-12,energetic,7,20.9,75,4.7,0.0,mild_light_rain_humid,Weather conditions show minimal influence on energetic music choice
+2025-12-12,calm,7,20.9,75,4.7,0.65,mild_light_rain_humid,Rainy conditions (4.7mm) align with calm music preference; High humidity (75.0%) supports calm music choice
+2025-12-12,happy,3,20.9,75,4.7,0.0,mild_light_rain_humid,Weather conditions show minimal influence on happy music choice
+2025-12-12,sad,3,20.9,75,4.7,0.45,mild_light_rain_humid,Rainy conditions (4.7mm) align with sad music preference
+2025-12-12,calm,4,20.9,75,4.7,0.5,mild_light_rain_humid,Rainy conditions (4.7mm) align with calm music preference; High humidity (75.0%) supports calm music choice
+2025-12-12,happy,9,20.9,75,4.7,0.0,mild_light_rain_humid,Weather conditions show minimal influence on happy music choice
